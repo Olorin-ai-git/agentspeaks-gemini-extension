@@ -1,0 +1,17 @@
+{
+  "name": "agentspeaks",
+  "version": "1.0.0",
+  "description": "AgentSpeaks: a phone line for your AI agent. Call your own verified phone, hear the answer, send texts, and read your line's calls and texts. OAuth; AgentSpeaks account required.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "AgentSpeaks": {
+      "httpUrl": "https://console.agentspeaks.ai/mcp",
+      "oauth": {
+        "enabled": true,
+        "scopes": [
+          "phone"
+        ]
+      }
+    }
+  }
+}
